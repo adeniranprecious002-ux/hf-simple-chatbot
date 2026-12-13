@@ -17,6 +17,11 @@ pip install -r requirements.txt
 python chatbot.py
 python chatbot_llm.py
 
+## Web interface (web-interface/)
+Flask backend serving the chatbot at /chatbot, plus a chat page.
+Run: cd web-interface && flask run
+Front-end template based on IBM's Skills Network lab (Apache 2.0).
+
 ## What I changed / observed
 - Added a guard that ignores empty input (it caused the model to hallucinate)
 - Raised max_new_tokens so replies don't cut off mid-sentence
